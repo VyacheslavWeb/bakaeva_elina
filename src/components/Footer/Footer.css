@@ -1,0 +1,24 @@
+.footer {
+    padding: 20px;
+    border-top: 1px solid #e9e1ee;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #593785 !important;
+}
+
+.footer__link > svg {
+    transform: rotate(180deg);
+}
