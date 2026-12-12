@@ -16,7 +16,7 @@ export const Footer = () => {
                         </p>
                     </NavLink>
 
-                    <NavLink className="footer__link" to="/">
+                    <NavLink className="footer__link" to="/#hero">
                         Наверх
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"></path></svg>
                     </NavLink>
