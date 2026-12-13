@@ -13,14 +13,12 @@
 }
 
 /* Links */
-
 a, a:link, a:visited, a:hover {
     text-decoration: none;
     color: #211b2b;
 }
 
 /* Common */
-
 aside, nav, footer, header, section, main {
 	display: block;
 }
@@ -48,7 +46,6 @@ address {
 }
 
 /* Form */
-
 input, textarea, button, select {
 	font-family: inherit;
     font-size: inherit;

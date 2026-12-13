@@ -260,6 +260,7 @@ body {
 /* Works */
 .works-section {
   padding: 80px 0;
+  border-top: 1px solid #e9e1ee;
 }
 
 .works-top {
@@ -366,7 +367,373 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--accent);
+  color: var(--accent) !important;
   font-size: 14px;
   font-weight: 800;
+}
+
+/* Partnership */
+.partnership-section, .experience-section {
+  padding: 80px 0;
+  background-color: #f5f1fa;
+  border-top: 1px solid #e9e1ee;
+}
+
+.partnership__title, .skills__title {
+  margin: 12px 0 16px;
+}
+
+.partnership__text {
+  margin-bottom: 28px;
+}
+
+.partnership__list, .skills__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 20px;
+}
+
+.partnership__item, .skills__item {
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 4px 13px #33204606;
+  border: 1px solid #e9e1ee;
+  background-color: #fff;
+}
+
+.partnership__item-icon, .skills__item-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  background-color: #f5f1fa;
+  color: var(--accent);
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.partnership__item-title, .skills__item-title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+.partnership__item-text {
+  color: #575063;
+  font-size: 14px;
+  line-height: 24px;
+  margin-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.partnership__item-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #593785 !important;
+  line-height: 1.5;
+}
+
+/* Skills */
+.skills-section {
+  padding: 80px 0;
+  border-top: 1px solid #e9e1ee;
+}
+
+.skills__title {
+  margin-bottom: 24px;
+}
+
+.skills__list {
+  margin-bottom: 28px;
+}
+
+.skills__item-title {
+  margin-bottom: 12px;
+}
+
+.skills__item-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.skills__item-opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 24px;
+  color: #575063;
+}
+
+.skills__item-opt > div {
+  width: 6px;
+  height: 6px;
+  background-color: var(--accent);
+  border-radius: 99px;
+}
+
+.skills__cards {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.skills__cards > span {
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.skills__cards > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skills__cards > div > div {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 8px 16px;
+  background-color: #fff;
+  border-radius: 99px;
+  border: 1px solid #e9e1ee;
+  color: #593785;
+}
+
+/* Contacts */
+.contacts-section {
+  padding: 80px 0;
+  border-top: 1px solid #e9e1ee;
+  color: #fff;
+}
+
+.contacts__inner {
+  background-image: radial-gradient(at 100% 0, #664687 0, #0000 59%);
+  background-color: #39265a;
+  padding: 48px;
+  border-radius: 26px;
+}
+
+.contacts-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #a28ab7;
+}
+
+.contacts__suptitle {
+  gap: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #e2d3fa;
+}
+
+.contacts__suptitle > div {
+  background-color: #e2d3fa;
+}
+
+.contacts__title {
+  margin-bottom: 16px;
+}
+
+.contacts__text {
+  color: #f0e7fa;
+  line-height: 28px;
+}
+
+.contacts__btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: fit-content;
+  color: var(--accent);
+  background-color: #fff;
+  padding: 12px 20px;
+  font-weight: 800;
+  border-radius: 10px;
+}
+
+.contacts__list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.contacts__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacts__item-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  color: #f0e7fa;
+  background-color: color-mix(in oklab, #fff 10%, transparent);
+}
+
+.contacts__item-link {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px;
+  width: 100%;
+  height: 100%;
+  background: #BFBFFFCC;
+  overflow-y: auto;
+  z-index: 201 !important;
+}
+
+.modal__box {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  z-index: 100 !important;
+}
+
+.modal__cross {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  color: var(--accent);
+}
+
+.partnership__title {
+  font-size: 36px;
+  letter-spacing: 0;
+  margin: 6px 0 24px;
+}
+
+.partnership__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.partnership__input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+}
+
+.partnership__block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.partnership__label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #211b2b;
+}
+
+.partnership__btn {
+  width: 100%;
+  text-align: center;
+  border: 1px solid var(--accent);
+  background-color: var(--accent);
+  font-size: 14px;
+  font-weight: 800;
+  border-radius: 10px;
+  color: #fff !important;
+  padding: 12px 18px;
+}
+
+.error {
+  color: red;
+}
+
+.modal__success-title {
+  color: var(--accent);
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.modal__success-text {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Experience */
+.experience__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.experience__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.experience__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  border-radius: 18px;
+  background-color: #fff;
+  box-shadow: 0 4px 13px #33204606;
+  border: 1px solid #e9e1ee;
+}
+
+.experience__item-years {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.experience__item-profession {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+}
+
+.experience__item-hint {
+  margin-top: -4px;
+  font-weight: 600;
+  color: #575063;
+}
+
+.experience__item-text {
+  font-size: 14px;
+  color: #575063;
+  line-height: 24px;
+  max-width: 100%;
 }
