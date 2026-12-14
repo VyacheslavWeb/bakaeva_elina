@@ -761,17 +761,43 @@ body {
     padding: 12px;
   }
 
-  .partnership__list {
+  .partnership__list, .skills__list {
     gap: 16px;
     align-items: stretch;
   }
 
-  .partnership__item {
+  .skills__title {
+    font-size: 42px;
+  }
+
+  .partnership__item, .skills__item {
     padding: 20px;
   }
 
   .partnership__item-title, .skills__item-title {
     font-size: 18px;
+  }
+
+  .experience__inner {
+    flex-direction: column;
+  }
+
+  .experience__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 100%;
+  }
+
+  .contacts__inner {
+    padding: 32px;
+  }
+
+  .contacts__title {
+    font-size: 46px;
+  }
+
+  .contacts__btn, .contacts__item-link, .contacts__text {
+    font-size: 14px;
   }
 }
 
@@ -812,7 +838,7 @@ body {
     font-size: 14px;
   }
 
-  .partnership__list {
+  .partnership__list, .skills__list {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -844,6 +870,23 @@ body {
   .works__list {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .experience__title {
+    font-size: 42px;
+  }
+
+  .contacts-top {
+    gap: 16px;
+  }
+
+  .contacts__title {
+    font-size: 36px;
+  }
+
+  .contacts__btn {
+    width: max-content;
+    min-width: max-content;
+  }
 }
 
 @media (max-width: 860px) {
@@ -868,6 +911,11 @@ body {
   .hero__img-wrapper {
     display: none;
   }
+
+  .contacts-top {
+    flex-direction: column;
+    gap: 12px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -878,6 +926,30 @@ body {
 
   .works__item-text {
     margin-bottom: 24px;
+  }
+
+  .skills__cards {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .skills__cards > div {
+    width: calc(100vw - 30px);
+    overflow: scroll;
+  }
+  .skills__cards > div::-webkit-scrollbar {
+    display: none;
+  }
+
+  .experience__list {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
   }
 }
 
@@ -927,11 +999,11 @@ body {
     width: max-content;
   }
 
-  .partnership-section {
+  .partnership-section, .skills-section, .experience-section, .contacts-section {
     padding: 60px 0;
   }
 
-  .partnership__list {
+  .partnership__list, .skills__list {
     grid-template-columns: 1fr;
   }
 
@@ -943,6 +1015,35 @@ body {
   .partnership__text {
     font-size: 14px;
     margin-bottom: 20px;
+  }
+
+  .skills__title, .experience__title {
+    font-size: 32px;
+  }
+
+  .experience__item {
+    padding: 20px;
+  }
+
+  .contacts__inner {
+    padding: 24px;
+  }
+
+  .contacts__title {
+    font-size: 32px;
+    margin: 8px 0 16px;
+  }
+
+  .contacts__text {
+    line-height: 1.4;
+  }
+
+  .partnership__label {
+    font-size: 16px;
+  }
+
+  .partnership__input {
+    font-size: 14px;
   }
 }
 

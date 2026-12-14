@@ -163,7 +163,7 @@ ${textValue}
                         <ul className="about__list">
                           <li className="about__item">
                             <div className="about__item-top">
-                              <h4 className="about__item-value">6+</h4>
+                              <h4 className="about__item-value">8+</h4>
                               <div className="about__item-icon">
                                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 12a20 20 0 0 0 18 0m-9 0v3"></path></svg>
                               </div>
@@ -391,7 +391,7 @@ ${textValue}
                           <div></div>
                           05 / Карьера
                         </h3>
-                        <h2 className="title">Опыт работы</h2>
+                        <h2 className="title experience__title">Опыт работы</h2>
                       </div>
                       <ul className="experience__list">
                         <li className="experience__item">
