@@ -152,7 +152,7 @@ ${textValue}
                           <br />
                           масштабные проекты
                         </h2>
-                        <p className="text">
+                        <p className="text about__text">
                           Я Project Manager с опытом управления кросс-функциональными командами. Начинала с бизнес-анализа, а сейчас веду LegalTech-проекты: общаюсь с клиентами, управляю командой и распределяю задачи.
                           <br />
                           <br />
@@ -212,7 +212,7 @@ ${textValue}
                       <div className="works-top">
                         <div className="works-top__left">
                           <h2 className="title works__title">Проекты и продукты</h2>
-                          <p className="text">Как бизнес-задачи становятся цифровыми решениями.</p>
+                          <p className="text works__text">Как бизнес-задачи становятся цифровыми решениями.</p>
                         </div>
                         <div className="works-top__right">
                           <ul className="works-top__tabs">
