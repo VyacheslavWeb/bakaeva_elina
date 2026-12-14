@@ -67,3 +67,13 @@
     font-weight: 800;
     color: #593785 !important;
 }
+
+@media (max-width: 768px) {
+    .header__nav {
+        display: none;
+    }
+
+    .header__logo > div {
+        display: none;
+    }
+}
